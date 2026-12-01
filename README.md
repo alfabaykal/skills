@@ -20,6 +20,14 @@ clearing context between tickets*. Baton is what runs that loop.
 
 ## Install
 
+As a Claude Code plugin (also available in claude.ai and cloud sessions when added there as a marketplace):
+
+```bash
+claude plugin install alfabaykal-skills --marketplace alfabaykal/skills
+```
+
+Or as plain skills:
+
 ```bash
 npx skills add alfabaykal/skills
 ```

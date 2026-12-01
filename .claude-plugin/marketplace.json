@@ -1,0 +1,15 @@
+{
+  "name": "alfabaykal",
+  "description": "Baton and auto-implement: skills that drive a feature or a ticket from a sentence to tested, committed work.",
+  "owner": {
+    "name": "Dmitrii Boiko",
+    "url": "https://github.com/alfabaykal"
+  },
+  "plugins": [
+    {
+      "name": "alfabaykal-skills",
+      "source": "./",
+      "description": "Baton drives a feature from a sentence to tested, committed work; auto-implement runs a ticket when an agent, not a human, implements it."
+    }
+  ]
+}

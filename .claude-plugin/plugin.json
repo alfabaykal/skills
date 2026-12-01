@@ -1,0 +1,12 @@
+{
+  "name": "alfabaykal-skills",
+  "description": "Baton conducts the mattpocock pipeline from a sentence to tested, committed work in one session; auto-implement runs mattpocock's implement when an agent hands a ticket to an executor.",
+  "author": {
+    "name": "Dmitrii Boiko",
+    "url": "https://github.com/alfabaykal"
+  },
+  "homepage": "https://github.com/alfabaykal/skills",
+  "repository": "https://github.com/alfabaykal/skills",
+  "license": "MIT",
+  "keywords": ["workflow", "implementation", "tickets", "mattpocock"]
+}
