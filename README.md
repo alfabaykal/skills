@@ -127,14 +127,6 @@ hook: [alfabaykal/by-the-book](https://github.com/alfabaykal/by-the-book).
 claude plugin install by-the-book --marketplace alfabaykal/by-the-book
 ```
 
-## Also bundled
-
-These skills ship in the same plugin so they are available wherever the marketplace is added, including cloud sessions. Each keeps its author's license:
-
-- `stop-slop` by [Hardik Pandya](https://github.com/hardikpandya/stop-slop), MIT ([LICENSE](skills/stop-slop/LICENSE))
-- `product-analytics` by [borghei](https://github.com/borghei/Claude-Skills), MIT with Commons Clause ([LICENSE](skills/product-analytics/LICENSE))
-- `ui-libraries`, a vetted list of ready-made web UI libraries
-
 ## License
 
-[MIT](LICENSE) © Dmitrii Boiko, except the bundled skills above
+[MIT](LICENSE) © Dmitrii Boiko
