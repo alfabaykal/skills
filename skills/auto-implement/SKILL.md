@@ -62,8 +62,14 @@ step, whether or not your brief names it, and follow it.
   reviewer applies `by-the-book:is-it-by-the-book`. That skill says when the
   axis applies and when to skip it.
 
-Skip a step only when the ticket has nothing for it (no test touched, for
-example), and say so in the report.
+Load each skill at its step every time, even when the step looks trivial:
+the skill itself lets you finish in one line when the ticket has nothing for
+it.
+
+When you cannot start a separate reviewer (a subagent has no tool to start
+agents), review yourself and write "Review: self-checked, independent review
+needed" in the report, never "clean". Whoever called you runs one
+independent review over the commits of the batch.
 
 If the plugin is not installed, stop and tell whoever called you to run
 `claude plugin install by-the-book --marketplace alfabaykal/by-the-book`.
@@ -103,10 +109,11 @@ End with what you built, the commit, each mechanism you chose with its source,
 the test runs (red, then green), each review round with what it found, and
 what is still open. Also:
 
-- Which `by-the-book` skills you loaded and at which step. A step you skipped,
-  and why.
+- Which `by-the-book` skills you loaded and at which step. A step the skill
+  closed in one line, and why.
 - No red run before the green one: say so under what is still open, and do
   not call the work test-first. Give the reviewers your test runs, so they see
-  it too.
+  it too. A red run means the new test ran and failed on the behavior it
+  checks. A test that did not compile is not a red run.
 - The reviewer's "Practice differs from a project rule" section, copied as
   written. Change nothing because of it: the owner decides.
